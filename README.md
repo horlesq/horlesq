@@ -6,27 +6,27 @@
   <img src="assets/typing.svg" alt="it works on my machine · turning coffee into commits · rm -rf node_modules &amp;&amp; pray · fighting the borrow checker · ..." />
 </p>
 
-## About me
+<!--## About me
 
 <p align="center">
   <img src="assets/about.svg" width="100%" alt="const horlesq = { role: 'Automation Engineer', building: 'bangermix', maintaining: 'gamelog', interests: ['software', 'embedded', 'AI', 'design'], selfHosts: ['n8n', 'gamelog', 'anything with a Dockerfile'], offline: ['snowboarding', 'mountain biking', 'weightlifting'] }" />
 </p>
 
-<!--## Featured projects
+## Featured projects
 
  <p align="center">
   <a href="https://github.com/horlesq/punch-app"><img src="assets/card-punch-app.svg" width="49%" alt="punch-app" /></a>
   <a href="https://github.com/horlesq/gamelog"><img src="assets/card-gamelog.svg" width="49%" alt="gamelog" /></a>
   <a href="https://github.com/horlesq/hungry-seal"><img src="assets/card-hungry-seal.svg" width="49%" alt="hungry-seal" /></a>
   <a href="https://github.com/horlesq/cookbook-ai"><img src="assets/card-cookbook-ai.svg" width="49%" alt="cookbook-ai" /></a>
-</p> -->
+</p>
 
 ## Stack & Tools
 
 <p align="center">
   <img src="assets/stack.svg" width="100%" alt="Tech stack. Frontend: React, Next.js, TypeScript. Mobile: Expo. Backend: Node.js, Python, FastAPI. Data: PostgreSQL, Supabase. Infra and automation: Docker, n8n, Git. Embedded and systems: C, C++, Rust." />
 </p>
-
+ -->
 ## 
 
 <p align="center">
